@@ -1,0 +1,19 @@
+#VRML_SIM R2021b utf8
+WorldInfo {
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation -0.1276615250033785 -0.876808681882335 -0.4635828625063422 2.6808672017137685
+  position -4.17492206151846 12.849312504870207 -7.655021320366546
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 20 20
+}
+Robot {
+  controller "board_generator"
+  supervisor TRUE
+}
